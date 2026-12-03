@@ -21,7 +21,7 @@ Orchestrating chaos
 
 Petit exercice Neo4j / Cypher pour dérouiller son graph processing  
 [https://maxdemarzi.com/2017/08/11/finding-triplets-with-neo4j/](https://maxdemarzi.com/2017/08/11/finding-triplets-with-neo4j/) · [archive](https://web.archive.org/web/20180219132412/https://maxdemarzi.com/2017/08/11/finding-triplets-with-neo4j/)
-En complément : [https://neo4j.com/blog/cypher-write-fast-furious/](https://neo4j.com/blog/cypher-write-fast-furious/)
+En complément : [https://neo4j.com/blog/cypher-write-fast-furious/](https://neo4j.com/blog/cypher-write-fast-furious/) *(moved)* · [archive](https://web.archive.org/web/20190819011803/https://neo4j.com/blog/cypher-write-fast-furious/)
 
 ## Code
 
