@@ -14,7 +14,7 @@ What every software engineer should know about search
 [https://medium.com/startup-grind/what-every-software-engineer-should-know-about-search-27d1df99f80d](https://medium.com/startup-grind/what-every-software-engineer-should-know-about-search-27d1df99f80d) · [archive](https://web.archive.org/web/20170919033430/https://medium.com/startup-grind/what-every-software-engineer-should-know-about-search-27d1df99f80d)
 
 Comparaison performance io server side : PHP, Java, Node.js, Go
-[https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
+[https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go) *(moved)*
 
 Revue des changements de protocole pour internet
 [https://blog.apnic.net/2017/12/12/internet-protocols-changing/](https://blog.apnic.net/2017/12/12/internet-protocols-changing/) · [archive](https://web.archive.org/web/20171217211720/https://blog.apnic.net/2017/12/12/internet-protocols-changing/)
