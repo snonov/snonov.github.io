@@ -93,49 +93,49 @@ In coding platform trend [Eclipse Che](https://www.eclipse.org/che/) *(moved)* �
    * [https://github.com/Egga-zz/katas/tree/master/modules](https://github.com/Egga-zz/katas/tree/master/modules) · [archive](https://web.archive.org/web/20261207065040/https://github.com/Egga-zz/katas/tree/master/modules)     
    * [https://github.com/klaube/kata](https://github.com/klaube/kata) · [archive](https://web.archive.org/web/20180611034317/https://github.com/klaube/kata)
    * [https://github.com/AnnaWeakclaw/refactoringGolf](https://github.com/AnnaWeakclaw/refactoringGolf)   
-   * [https://github.com/victorrentea/kata-trivia-java](https://github.com/victorrentea/kata-trivia-java)    
+   * [https://github.com/victorrentea/kata-trivia-java](https://github.com/victorrentea/kata-trivia-java) · [archive](https://web.archive.org/web/20211127110721/https://github.com/victorrentea/kata-trivia-java)    
  * C# Kata 
-   * [https://github.com/ardalis/kata-catalog](https://github.com/ardalis/kata-catalog)
+   * [https://github.com/ardalis/kata-catalog](https://github.com/ardalis/kata-catalog) · [archive](https://web.archive.org/web/20200827121422/https://github.com/ardalis/kata-catalog)
  
 
 
 ## Other practises exercices
-* Refactoring legacy code [https://github.com/jbrains/trivia](https://github.com/jbrains/trivia), see Devoxx Video [https://www.youtube.com/watch?v=xXvuBX1bVh8](https://www.youtube.com/watch?v=xXvuBX1bVh8)   
+* Refactoring legacy code [https://github.com/jbrains/trivia](https://github.com/jbrains/trivia) · [archive](https://web.archive.org/web/20160119083435/https://github.com/jbrains/trivia), see Devoxx Video [https://www.youtube.com/watch?v=xXvuBX1bVh8](https://www.youtube.com/watch?v=xXvuBX1bVh8) · [archive](https://web.archive.org/web/20211019060629/https://www.youtube.com/watch?v=xXvuBX1bVh8)   
 
 ## Prepare interview
 
 Over that sample of Google resources reco to prepare their interview :   
-[https://levelup.gitconnected.com/i-got-rejected-by-google-1ab8f7a4908e](https://levelup.gitconnected.com/i-got-rejected-by-google-1ab8f7a4908e)
+[https://levelup.gitconnected.com/i-got-rejected-by-google-1ab8f7a4908e](https://levelup.gitconnected.com/i-got-rejected-by-google-1ab8f7a4908e) · [archive](https://web.archive.org/web/20261207201831/https://levelup.gitconnected.com/i-got-rejected-by-google-1ab8f7a4908e)
 
 Online material to prepare FAANG (Facebook aka Meta, Amazon, Apple, Netflix, Google) interviews :     
-[https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb](https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb)
+[https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb](https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb) · [archive](https://web.archive.org/web/20220719205145/https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb)
 
 Some Github repositories to help in preparation :  
-* Coding interview guide [https://github.com/jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university)    
-* Another one [https://github.com/yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook)   
-* Another other one [https://github.com/Olshansk/interview](https://github.com/Olshansk/interview)   
-* Leetcode Java answer [https://github.com/gouthampradhan/leetcode](https://github.com/gouthampradhan/leetcode)   
-* Web guide on how it works [https://github.com/vasanthk/how-web-works](https://github.com/vasanthk/how-web-works)   
+* Coding interview guide [https://github.com/jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) · [archive](https://web.archive.org/web/20180102023624/https://github.com/jwasham/coding-interview-university)    
+* Another one [https://github.com/yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) · [archive](https://web.archive.org/web/20171122170457/https://github.com/yangshun/tech-interview-handbook)   
+* Another other one [https://github.com/Olshansk/interview](https://github.com/Olshansk/interview) · [archive](https://web.archive.org/web/20201027231517/https://github.com/Olshansk/interview)   
+* Leetcode Java answer [https://github.com/gouthampradhan/leetcode](https://github.com/gouthampradhan/leetcode) · [archive](https://web.archive.org/web/20171114210115/https://github.com/gouthampradhan/leetcode)   
+* Web guide on how it works [https://github.com/vasanthk/how-web-works](https://github.com/vasanthk/how-web-works) · [archive](https://web.archive.org/web/20170412132355/https://github.com/vasanthk/how-web-works)   
 
 Questions samples in interview design :
-* [https://medium.com/javarevisited/25-software-design-interview-questions-to-crack-any-programming-and-technical-interviews-4b8237942db0](https://medium.com/javarevisited/25-software-design-interview-questions-to-crack-any-programming-and-technical-interviews-4b8237942db0)
-* [https://www.java67.com/2016/07/top-5-object-oriented-design-interview-questions.html](https://www.java67.com/2016/07/top-5-object-oriented-design-interview-questions.html)
-* [https://javarevisited.blogspot.com/2022/03/how-to-design-trade-position-calculator.html](https://javarevisited.blogspot.com/2022/03/how-to-design-trade-position-calculator.html)
-* [Threading Questions in Job Interviews](https://www.javaspecialists.eu/archive/Issue265.html)    
-* [Java Interview Questions for Programmers](https://dzone.com/articles/50-java-interview-questions-for-programmers)    
-* [Microservices Interview Questions and Answers](https://www.javacodegeeks.com/2019/04/microservices-interview-questions-and-answers.html)    
-* [Top 20 System Design Interview Questions for Java Programmers](https://dzone.com/articles/top-20-system-design-interview-questions-for-java)     
-* [Top 100 Data Structure and Algorithm Interview Questions for Java Programmers](http://www.java67.com/2018/06/data-structure-and-algorithm-interview-questions-programmers.html)    
-* [20 Design Patterns and Software Design Interview Questions for Programmers](https://javarevisited.blogspot.com/2012/06/20-design-pattern-and-software-design.html)    
-* [130+ Java Interview Questions Answers for 2 to 7 Year Experienced Programmers](https://javarevisited.blogspot.com/2015/10/133-java-interview-questions-answers-from-last-5-years.html)    
-* [Top 50 Java Thread Interview Questions Answers for Experienced](https://javarevisited.blogspot.com/2014/07/top-50-java-multithreading-interview-questions-answers.html)   
-* [Java Programming Mock Tests](https://www.geeksforgeeks.org/quiz-corner-gq/#Java%20Programming%20Mock%20Tests)   
-* [Some Kata](http://codekata.com/)     
-* [Data Structure and Algorithms Interview Questions for Programmers](https://medium.com/hackernoon/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
+* [https://medium.com/javarevisited/25-software-design-interview-questions-to-crack-any-programming-and-technical-interviews-4b8237942db0](https://medium.com/javarevisited/25-software-design-interview-questions-to-crack-any-programming-and-technical-interviews-4b8237942db0) · [archive](https://web.archive.org/web/20200501084658/https://medium.com/javarevisited/25-software-design-interview-questions-to-crack-any-programming-and-technical-interviews-4b8237942db0)
+* [https://www.java67.com/2016/07/top-5-object-oriented-design-interview-questions.html](https://www.java67.com/2016/07/top-5-object-oriented-design-interview-questions.html) · [archive](https://web.archive.org/web/20180108094547/https://www.java67.com/2016/07/top-5-object-oriented-design-interview-questions.html)
+* [https://javarevisited.blogspot.com/2022/03/how-to-design-trade-position-calculator.html](https://javarevisited.blogspot.com/2022/03/how-to-design-trade-position-calculator.html) · [archive](https://web.archive.org/web/20220401050531/https://javarevisited.blogspot.com/2022/03/how-to-design-trade-position-calculator.html)
+* [Threading Questions in Job Interviews](https://www.javaspecialists.eu/archive/Issue265.html) *(moved)* · [archive](https://web.archive.org/web/20190721044449/https://www.javaspecialists.eu/archive/Issue265.html)    
+* [Java Interview Questions for Programmers](https://dzone.com/articles/50-java-interview-questions-for-programmers) · [archive](https://web.archive.org/web/20190305121517/https://dzone.com/articles/50-java-interview-questions-for-programmers)    
+* [Microservices Interview Questions and Answers](https://www.javacodegeeks.com/2019/04/microservices-interview-questions-and-answers.html) *(moved)* · [archive](https://web.archive.org/web/20190921192522/https://www.javacodegeeks.com/2019/04/microservices-interview-questions-and-answers.html)    
+* [Top 20 System Design Interview Questions for Java Programmers](https://dzone.com/articles/top-20-system-design-interview-questions-for-java) · [archive](https://web.archive.org/web/20190414232813/https://dzone.com/articles/top-20-system-design-interview-questions-for-java)     
+* [Top 100 Data Structure and Algorithm Interview Questions for Java Programmers](http://www.java67.com/2018/06/data-structure-and-algorithm-interview-questions-programmers.html) · [archive](https://web.archive.org/web/20180702115845/http://www.java67.com/2018/06/data-structure-and-algorithm-interview-questions-programmers.html)    
+* [20 Design Patterns and Software Design Interview Questions for Programmers](https://javarevisited.blogspot.com/2012/06/20-design-pattern-and-software-design.html) · [archive](https://web.archive.org/web/20180111121515/https://javarevisited.blogspot.com/2012/06/20-design-pattern-and-software-design.html)    
+* [130+ Java Interview Questions Answers for 2 to 7 Year Experienced Programmers](https://javarevisited.blogspot.com/2015/10/133-java-interview-questions-answers-from-last-5-years.html) · [archive](https://web.archive.org/web/20180125125142/https://javarevisited.blogspot.com/2015/10/133-java-interview-questions-answers-from-last-5-years.html)    
+* [Top 50 Java Thread Interview Questions Answers for Experienced](https://javarevisited.blogspot.com/2014/07/top-50-java-multithreading-interview-questions-answers.html) · [archive](https://web.archive.org/web/20180119163655/https://javarevisited.blogspot.com/2014/07/top-50-java-multithreading-interview-questions-answers.html)   
+* [Java Programming Mock Tests](https://www.geeksforgeeks.org/quiz-corner-gq/#Java%20Programming%20Mock%20Tests) · [archive](https://web.archive.org/web/20171120175533/https://www.geeksforgeeks.org/quiz-corner-gq/#Java%20Programming%20Mock%20Tests)   
+* [Some Kata](http://codekata.com/) · [archive](https://web.archive.org/web/20180129160653/http://codekata.com/)     
+* [Data Structure and Algorithms Interview Questions for Programmers](https://medium.com/hackernoon/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0) · [archive](https://web.archive.org/web/20190901230638/https://medium.com/hackernoon/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
 
 Spring interview quesitons sample :     
-* [https://www.java67.com/2012/08/spring-interview-questions-answers.html](https://www.java67.com/2012/08/spring-interview-questions-answers.html)     
-* [https://javarevisited.blogspot.com/2020/05/top-20-spring-boot-interview-questions-answers.html](https://javarevisited.blogspot.com/2020/05/top-20-spring-boot-interview-questions-answers.html)     
+* [https://www.java67.com/2012/08/spring-interview-questions-answers.html](https://www.java67.com/2012/08/spring-interview-questions-answers.html) · [archive](https://web.archive.org/web/20180129062758/https://www.java67.com/2012/08/spring-interview-questions-answers.html)     
+* [https://javarevisited.blogspot.com/2020/05/top-20-spring-boot-interview-questions-answers.html](https://javarevisited.blogspot.com/2020/05/top-20-spring-boot-interview-questions-answers.html) · [archive](https://web.archive.org/web/20200523231404/https://javarevisited.blogspot.com/2020/05/top-20-spring-boot-interview-questions-answers.html)     
 
 
 
