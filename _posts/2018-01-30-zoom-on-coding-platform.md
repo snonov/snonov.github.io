@@ -92,7 +92,7 @@ In coding platform trend [Eclipse Che](https://www.eclipse.org/che/) *(moved)* �
    * [https://github.com/YDanot?tab=repositories&q=&type=&language=java&sort=](https://github.com/YDanot?tab=repositories&q=&type=&language=java&sort=) · [archive](https://web.archive.org/web/20261207065019/https://github.com/YDanot?tab=repositories&q=&type=&language=java&sort=)   
    * [https://github.com/Egga-zz/katas/tree/master/modules](https://github.com/Egga-zz/katas/tree/master/modules) · [archive](https://web.archive.org/web/20261207065040/https://github.com/Egga-zz/katas/tree/master/modules)     
    * [https://github.com/klaube/kata](https://github.com/klaube/kata) · [archive](https://web.archive.org/web/20180611034317/https://github.com/klaube/kata)
-   * [https://github.com/AnnaWeakclaw/refactoringGolf](https://github.com/AnnaWeakclaw/refactoringGolf)   
+   * [https://github.com/AnnaWeakclaw/refactoringGolf](https://github.com/AnnaWeakclaw/refactoringGolf) · [archive](https://web.archive.org/web/20261209221418/https://github.com/AnnaWeakclaw/refactoringGolf)   
    * [https://github.com/victorrentea/kata-trivia-java](https://github.com/victorrentea/kata-trivia-java) · [archive](https://web.archive.org/web/20211127110721/https://github.com/victorrentea/kata-trivia-java)    
  * C# Kata 
    * [https://github.com/ardalis/kata-catalog](https://github.com/ardalis/kata-catalog) · [archive](https://web.archive.org/web/20200827121422/https://github.com/ardalis/kata-catalog)
