@@ -17,9 +17,9 @@ Apache Parquet is a columnar storage format available to any project in the Hado
 Built on Twitter and Cloudera collaboration, first version Apache parquet 1.0 was released on july 2013.
 
 Inspired from Dremel google paper     
-* Dremel paper [http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf][http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf]http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf)
-* Twitter blog article [https://blog.twitter.com/engineering/en_us/a/2013/dremel-made-simple-with-parquet.html](https://blog.twitter.com/engineering/en_us/a/2013/dremel-made-simple-with-parquet.html][https://blog.twitter.com/engineering/en_us/a/2013/dremel-made-simple-with-parquet.html]https://blog.twitter.com/engineering/en_us/a/2013/dremel-made-simple-with-parquet.html)
-* Twitter blog article [https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop.html](https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop.html][https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop.html]https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop.html)
+* Dremel paper [http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf)
+* Twitter blog article [https://blog.twitter.com/engineering/en_us/a/2013/dremel-made-simple-with-parquet.html](https://blog.twitter.com/engineering/en_us/a/2013/dremel-made-simple-with-parquet.html)
+* Twitter blog article [https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop.html](https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop.html)
 
 ## Main references urls     
 

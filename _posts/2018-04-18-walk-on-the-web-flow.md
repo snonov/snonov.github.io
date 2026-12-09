@@ -32,9 +32,9 @@ API documentation strategy
 ## Dev
 
 Really nice series on Java 8, lambda, streams, ....     
-* [https://dzone.com/articles/j](https://dzone.com/articles/j)λvλ-8-a-comprehensive-look
-* [https://dzone.com/articles/j](https://dzone.com/articles/j)λvλ-8-a-comprehensive-look-part-11-lambdas-under
-* [https://dzone.com/articles/j](https://dzone.com/articles/j)λvλ-8-a-comprehensive-look-part-12-insight-into-s
+* [https://dzone.com/articles/jλvλ-8-a-comprehensive-look](https://dzone.com/articles/jλvλ-8-a-comprehensive-look)
+* [https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-11-lambdas-under](https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-11-lambdas-under)
+* [https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-12-insight-into-s](https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-12-insight-into-s)
 
 How JVM is working    
 * [https://blog.takipi.com/jvm-architecture-101-get-to-know-your-virtual-machine/](https://blog.takipi.com/jvm-architecture-101-get-to-know-your-virtual-machine/)
