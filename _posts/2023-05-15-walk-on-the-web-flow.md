@@ -42,7 +42,7 @@ Java Sequenced collection, work in progress
 * [https://inside.java/2023/05/12/quality-heads-up/](https://inside.java/2023/05/12/quality-heads-up/) · [archive](https://web.archive.org/web/20230512084204/https://inside.java/2023/05/12/quality-heads-up/)    
 
 Quick nic summuray java evolution from 8 to 18     
-* [https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-18/](https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-18/)    
+* [https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-18/](https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-18/) · [archive](https://web.archive.org/web/20230402011841/https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-18/)    
 
 Aws lambda for containers developer     
 * [https://aws.amazon.com/fr/blogs/containers/aws-lambda-for-the-containers-developer/](https://aws.amazon.com/fr/blogs/containers/aws-lambda-for-the-containers-developer/) · [archive](https://web.archive.org/web/20261209222842/https://aws.amazon.com/fr/blogs/containers/aws-lambda-for-the-containers-developer/)      

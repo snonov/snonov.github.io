@@ -57,10 +57,10 @@ Introduction to Graph theory
 Some Java User Group youtube channels :   
 * JUG switzerland : [https://www.youtube.com/c/JavaUserGroupSwitzerland/videos](https://www.youtube.com/c/JavaUserGroupSwitzerland/videos) · [archive](https://web.archive.org/web/20221109122547/https://www.youtube.com/c/JavaUserGroupSwitzerland/videos)    
 * JUG NY [https://www.youtube.com/@NYJavaSIG/videos](https://www.youtube.com/@NYJavaSIG/videos) · [archive](https://web.archive.org/web/20261209221311/https://www.youtube.com/@NYJavaSIG/videos)    
-* Paris JUG [https://www.youtube.com/@ParisJUG/videos](https://www.youtube.com/@ParisJUG/videos)    
+* Paris JUG [https://www.youtube.com/@ParisJUG/videos](https://www.youtube.com/@ParisJUG/videos) · [archive](https://web.archive.org/web/20261210062054/https://www.youtube.com/@ParisJUG/videos)    
 
 Zoom on Kata Trivia :    
-* Live coding part 1 : [https://www.youtube.com/watch?v=iOYsxBvMkLk](https://www.youtube.com/watch?v=iOYsxBvMkLk)    
+* Live coding part 1 : [https://www.youtube.com/watch?v=iOYsxBvMkLk](https://www.youtube.com/watch?v=iOYsxBvMkLk) · [archive](https://web.archive.org/web/20230406102110/https://www.youtube.com/watch?v=iOYsxBvMkLk)    
 * Live coding part 2 : [https://www.youtube.com/watch?v=OVqnQ0xxx0I&t=469s](https://www.youtube.com/watch?v=OVqnQ0xxx0I&t=469s) · [archive](https://web.archive.org/web/20261209221432/https://www.youtube.com/watch?v=OVqnQ0xxx0I&t=469s)     
 * Live coding Trivia : [https://github.com/victorrentea/kata-trivia-java](https://github.com/victorrentea/kata-trivia-java) · [archive](https://web.archive.org/web/20211127110721/https://github.com/victorrentea/kata-trivia-java)    
 * Another Trivia repo [https://github.com/jbrains/trivia](https://github.com/jbrains/trivia) · [archive](https://web.archive.org/web/20160119083435/https://github.com/jbrains/trivia)    

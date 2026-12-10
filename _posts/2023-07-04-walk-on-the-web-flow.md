@@ -15,10 +15,10 @@ Streams design on Java (and what is missing)
 
 
 A classical, The JSR-133 Cookbook for Compiler Writers     
-* [https://gee.cs.oswego.edu/dl/jmm/cookbook.html](https://gee.cs.oswego.edu/dl/jmm/cookbook.html)    
+* [https://gee.cs.oswego.edu/dl/jmm/cookbook.html](https://gee.cs.oswego.edu/dl/jmm/cookbook.html) · [archive](https://web.archive.org/web/20230603160332/https://gee.cs.oswego.edu/dl/jmm/cookbook.html)    
 
 12 factor app revisited     
-* [https://architecturenotes.co/12-factor-app-revisited/](https://architecturenotes.co/12-factor-app-revisited/)     
+* [https://architecturenotes.co/12-factor-app-revisited/](https://architecturenotes.co/12-factor-app-revisited/) *(moved)* · [archive](https://web.archive.org/web/20230609075122/https://architecturenotes.co/12-factor-app-revisited/)     
 
 ChatGPT, openAI SpringBoot starter    
 * [https://github.com/linux-china/chatgpt-spring-boot-starter](https://github.com/linux-china/chatgpt-spring-boot-starter)    
@@ -60,11 +60,11 @@ GC and Latency
 * [https://www.javaspecialists.eu/archive/Issue310-Garbage-Collection-and-P99-Latency.html](https://www.javaspecialists.eu/archive/Issue310-Garbage-Collection-and-P99-Latency.html)    
 
 Introduction and pitfalls of Java's new concurrency model (Virtualthread) by David Vlijmincx    
-* [https://www.youtube.com/watch?v=UjzLaVI87mA](https://www.youtube.com/watch?v=UjzLaVI87mA)     
+* [https://www.youtube.com/watch?v=UjzLaVI87mA](https://www.youtube.com/watch?v=UjzLaVI87mA) · [archive](https://web.archive.org/web/20230606211529/https://www.youtube.com/watch?v=UjzLaVI87mA)     
 
 Some java kata    
 * Java Spring Kata : [https://github.com/BNYMellon/spring-kata](https://github.com/BNYMellon/spring-kata)    
-* Java Kata : [https://github.com/BNYMellon/CodeKatas](https://github.com/BNYMellon/CodeKatas)     
+* Java Kata : [https://github.com/BNYMellon/CodeKatas](https://github.com/BNYMellon/CodeKatas) · [archive](https://web.archive.org/web/20180617150821/https://github.com/BNYMellon/CodeKatas)     
 
 ## Tool   
 

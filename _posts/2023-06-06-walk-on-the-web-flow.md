@@ -61,7 +61,7 @@ Use case InnerSource
 LLM courses :    
 * New Andrew Ng courses : [https://www.deeplearning.ai/short-courses/](https://www.deeplearning.ai/short-courses/) *(moved)* · [archive](https://web.archive.org/web/20230604112750/https://www.deeplearning.ai/short-courses/)     
 * Google AI : [https://www.cloudskillsboost.google/paths/118](https://www.cloudskillsboost.google/paths/118) *(moved)* · [archive](https://web.archive.org/web/20230606194305/https://www.cloudskillsboost.google/paths/118)    
-* Compare LLM  [https://lmsys.org/projects/](https://lmsys.org/projects/)    
+* Compare LLM  [https://lmsys.org/projects/](https://lmsys.org/projects/) · [archive](https://web.archive.org/web/20230605003523/https://lmsys.org/projects/)    
 * Hard stuff about Llm : [https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm](https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm) · [archive](https://web.archive.org/web/20230605215227/https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm)      
 
 Map of Github :    

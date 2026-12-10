@@ -67,7 +67,7 @@ Nice visual representaiotn of loadbalancing strategies
 * [https://samwho.dev/load-balancing/](https://samwho.dev/load-balancing/) · [archive](https://web.archive.org/web/20230425185419/https://samwho.dev/load-balancing/)    
 
 Video from Voxxed day Bucarest : 
-* Ana-Maria Mihălceanu - A Glance At The Java Performance Toolbox : [https://www.youtube.com/watch?v=hHhmn2Sk2Z0](https://www.youtube.com/watch?v=hHhmn2Sk2Z0)
+* Ana-Maria Mihălceanu - A Glance At The Java Performance Toolbox : [https://www.youtube.com/watch?v=hHhmn2Sk2Z0](https://www.youtube.com/watch?v=hHhmn2Sk2Z0) · [archive](https://web.archive.org/web/20241204082439/https://www.youtube.com/watch?v=hHhmn2Sk2Z0)
 * Carlos Sanchez - We Moved one Java Product to Kubernetes and This Is What We Learned : [https://www.youtube.com/watch?v=agBH6Pb3tz0](https://www.youtube.com/watch?v=agBH6Pb3tz0) · [archive](https://web.archive.org/web/20230517114337/https://www.youtube.com/watch?v=agBH6Pb3tz0) 
 * Johan Janssen - Why and How to Upgrade to Java 17 (and Prepare for 21) : [https://www.youtube.com/watch?v=-W2OdeOdyYg](https://www.youtube.com/watch?v=-W2OdeOdyYg) · [archive](https://web.archive.org/web/20230522103156/https://www.youtube.com/watch?v=-W2OdeOdyYg)
 * Magda Miu - The 3As of Psychological Safety (increasingly present concept in the management of high-performing teams) : [https://www.youtube.com/watch?v=Rt2LubG24DA](https://www.youtube.com/watch?v=Rt2LubG24DA)    
