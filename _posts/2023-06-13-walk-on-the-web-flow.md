@@ -8,7 +8,7 @@ tags : Refactoring Java Exception Nullpointer Nicolaiparlog Slidedeck Misinforma
 ## Architecture  
 
 PACELC theorem     
-* [https://en.wikipedia.org/wiki/PACELC_theorem](https://en.wikipedia.org/wiki/PACELC_theorem)    
+* [https://en.wikipedia.org/wiki/PACELC_theorem](https://en.wikipedia.org/wiki/PACELC_theorem) · [archive](https://web.archive.org/web/20170715005405/https://en.wikipedia.org/wiki/PACELC_theorem)    
 
 Neverworkintheory conferencies :   
 * About libraries and their dependencies [https://neverworkintheory.org/2023/06/13/kula-raula.html](https://neverworkintheory.org/2023/06/13/kula-raula.html)      

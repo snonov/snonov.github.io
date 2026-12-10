@@ -50,7 +50,7 @@ Test with fakes, mocks, Spies and stubs
 Revisiting Gang of four aka GoF Design pattern with modern Java     
 * Mario Fusco [https://github.com/mariofusco/from-gof-to-lambda](https://github.com/mariofusco/from-gof-to-lambda) · [archive](https://web.archive.org/web/20230409194022/https://github.com/mariofusco/from-gof-to-lambda)
 * Rémi Forax [https://github.com/forax/design-pattern-reloaded](https://github.com/forax/design-pattern-reloaded) · [archive](https://web.archive.org/web/20201126101827/https://github.com/forax/design-pattern-reloaded)
-* Edson Yanaga [https://github.com/yanaga/revisiting-design-patterns](https://github.com/yanaga/revisiting-design-patterns)
+* Edson Yanaga [https://github.com/yanaga/revisiting-design-patterns](https://github.com/yanaga/revisiting-design-patterns) · [archive](https://web.archive.org/web/20230324123339/https://github.com/yanaga/revisiting-design-patterns)
 
 ## Tool   
 

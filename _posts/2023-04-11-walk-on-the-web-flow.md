@@ -28,7 +28,7 @@ Java Serialization zoom (lib, best practises, ...)
 Reproducible build initiative    
 * [https://reproducible-builds.org/docs/jvm/](https://reproducible-builds.org/docs/jvm/) · [archive](https://web.archive.org/web/20230406131932/https://reproducible-builds.org/docs/jvm/)     
 * [https://github.com/jvm-repo-rebuild/reproducible-central#readme](https://github.com/jvm-repo-rebuild/reproducible-central#readme) · [archive](https://web.archive.org/web/20230108004738/https://github.com/jvm-repo-rebuild/reproducible-central#readme)    
-* [https://maven.apache.org/guides/mini/guide-reproducible-builds.html](https://maven.apache.org/guides/mini/guide-reproducible-builds.html)    
+* [https://maven.apache.org/guides/mini/guide-reproducible-builds.html](https://maven.apache.org/guides/mini/guide-reproducible-builds.html) · [archive](https://web.archive.org/web/20230327072133/https://maven.apache.org/guides/mini/guide-reproducible-builds.html)    
 
 ChatGPT et kubernetes generation    
 * [https://github.com/sozercan/kubectl-ai](https://github.com/sozercan/kubectl-ai) · [archive](https://web.archive.org/web/20230402061759/https://github.com/sozercan/kubectl-ai)   
