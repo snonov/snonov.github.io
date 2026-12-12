@@ -61,4 +61,4 @@ Veille technos Java, vérifier vos following sous Twitter
 
 Origine du métier de SRE (Site Reliability Engineering) : Benjamin Treynor Sloss de Google
 * [https://www.oreilly.com/people/benjamin-treynor-sloss](https://www.oreilly.com/people/benjamin-treynor-sloss) · [archive](https://web.archive.org/web/20170127000211/https://www.oreilly.com/people/benjamin-treynor-sloss)
-* [https://blog.newrelic.com/2017/10/30/site-reliability-engineer-sre/](https://blog.newrelic.com/2017/10/30/site-reliability-engineer-sre/) *(offline, no archive)*
+* [https://blog.newrelic.com/2017/10/30/site-reliability-engineer-sre/](https://blog.newrelic.com/2017/10/30/site-reliability-engineer-sre/) *(offline)* · [archive](https://web.archive.org/web/20210507050721/https://newrelic.com/blog/nerd-life/site-reliability-engineer-sre)

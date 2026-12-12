@@ -8,14 +8,14 @@ tags : Blockchain Git Flamegraph Java9 Jvm Java Java8 Cloud Aws Kafka Spark Cass
 ## Architecture
 
 DB cloud and their tradeoff
-[https://blog.yugabyte.com/practical-tradeoffs-in-google-cloud-spanner-azure-cosmos-db-and-yugabyte-db-ce720e07c0fd](https://blog.yugabyte.com/practical-tradeoffs-in-google-cloud-spanner-azure-cosmos-db-and-yugabyte-db-ce720e07c0fd) *(offline, no archive)*
+[https://blog.yugabyte.com/practical-tradeoffs-in-google-cloud-spanner-azure-cosmos-db-and-yugabyte-db-ce720e07c0fd](https://blog.yugabyte.com/practical-tradeoffs-in-google-cloud-spanner-azure-cosmos-db-and-yugabyte-db-ce720e07c0fd) *(offline)* · [archive](https://web.archive.org/web/20220809082656/https://www.yugabyte.com/blog/practical-tradeoffs-in-google-cloud-spanner-azure-cosmos-db-and-yugabyte-db/)
 
 CAP theorem extension, PACCEL
 [https://en.wikipedia.org/wiki/PACELC_theorem](https://en.wikipedia.org/wiki/PACELC_theorem) · [archive](https://web.archive.org/web/20170715005405/https://en.wikipedia.org/wiki/PACELC_theorem)
 [http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf](http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf) *(moved)* · [archive](https://web.archive.org/web/20171209122426/http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf)
 
 SQL, NoSQL en 2017
-[https://blog.yugabyte.com/nosql-vs-sql-in-2017-58a42ce159b8](https://blog.yugabyte.com/nosql-vs-sql-in-2017-58a42ce159b8) *(offline, no archive)*
+[https://blog.yugabyte.com/nosql-vs-sql-in-2017-58a42ce159b8](https://blog.yugabyte.com/nosql-vs-sql-in-2017-58a42ce159b8) *(offline)* · [archive](https://web.archive.org/web/20220809070904/https://www.yugabyte.com/blog/nosql-vs-sql-in-2017/)
 
 Debugging microservices : OpenTracing, Squash, Service Mesh
 [https://www.infoq.com/presentations/squash-microservices-container](https://www.infoq.com/presentations/squash-microservices-container) · [archive](https://web.archive.org/web/20180508232209/https://www.infoq.com/presentations/squash-microservices-container)

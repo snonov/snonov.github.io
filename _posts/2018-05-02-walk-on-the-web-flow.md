@@ -57,7 +57,7 @@ Flogger, fluent API logger for Java (from google)
 * logger tools collection (logstash, splunk, ...) [https://jaxenter.com/which-logging-tool-is-right-for-me-121414.html](https://jaxenter.com/which-logging-tool-is-right-for-me-121414.html) *(moved)* · [archive](https://web.archive.org/web/20160805203123/https://jaxenter.com/which-logging-tool-is-right-for-me-121414.html)
 
 Cloud infrastructre automation tools collection (ansible, ...)      
-[https://blog.newrelic.com/2018/04/19/best-cloud-infrastructure-automation-tools/](https://blog.newrelic.com/2018/04/19/best-cloud-infrastructure-automation-tools/) *(offline, no archive)*
+[https://blog.newrelic.com/2018/04/19/best-cloud-infrastructure-automation-tools/](https://blog.newrelic.com/2018/04/19/best-cloud-infrastructure-automation-tools/) *(offline)* · [archive](https://web.archive.org/web/20210511051242/https://newrelic.com/blog/best-practices/best-cloud-infrastructure-automation-tools)
 
 After Apple take FoundationDb open sourced (again ... back)    
 [https://www.foundationdb.org/](https://www.foundationdb.org/) · [archive](https://web.archive.org/web/20180420123540/https://www.foundationdb.org/)

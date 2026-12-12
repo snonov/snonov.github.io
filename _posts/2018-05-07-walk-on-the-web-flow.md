@@ -51,7 +51,7 @@ Java concurrency :
 ## Tool
 
 Ditributed Tracing    
-[https://blog.newrelic.com/2018/04/27/understanding-distributed-tracing/](https://blog.newrelic.com/2018/04/27/understanding-distributed-tracing/) *(offline, no archive)*
+[https://blog.newrelic.com/2018/04/27/understanding-distributed-tracing/](https://blog.newrelic.com/2018/04/27/understanding-distributed-tracing/) *(offline)* · [archive](https://web.archive.org/web/20210417115410/https://newrelic.com/blog/how-to-relic/understanding-distributed-tracing)
 
 GraalVM    
 * [https://www.infoq.com/news/2018/04/oracle-graalvm-v1](https://www.infoq.com/news/2018/04/oracle-graalvm-v1) · [archive](https://web.archive.org/web/20180427191655/https://www.infoq.com/news/2018/04/oracle-graalvm-v1)

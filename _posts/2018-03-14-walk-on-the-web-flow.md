@@ -45,7 +45,7 @@ OpenJ9, eclipse JVM implementation (from IBM J9)
 [https://dzone.com/articles/hello-openj9-on-windows-i-didnt-expect-you-so-soon](https://dzone.com/articles/hello-openj9-on-windows-i-didnt-expect-you-so-soon) · [archive](https://web.archive.org/web/20180314133126/https://dzone.com/articles/hello-openj9-on-windows-i-didnt-expect-you-so-soon)
 
 Kafka partitionning strategies    
-[https://blog.newrelic.com/2018/03/13/effective-strategies-kafka-topic-partitioning/](https://blog.newrelic.com/2018/03/13/effective-strategies-kafka-topic-partitioning/) *(offline, no archive)*
+[https://blog.newrelic.com/2018/03/13/effective-strategies-kafka-topic-partitioning/](https://blog.newrelic.com/2018/03/13/effective-strategies-kafka-topic-partitioning/) *(offline)* · [archive](https://web.archive.org/web/20210521084927/https://newrelic.com/blog/best-practices/effective-strategies-kafka-topic-partitioning)
 
 ## Tool
 

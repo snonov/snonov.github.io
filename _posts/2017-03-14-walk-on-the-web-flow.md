@@ -68,7 +68,7 @@ Native or not graph database
 ## Various
 
 Pour la veille techno, les leaders du cloud à suivre    
-[https://blog.newrelic.com/2017/03/09/cloud-computing-leaders-to-follow-online/](https://blog.newrelic.com/2017/03/09/cloud-computing-leaders-to-follow-online/) *(offline, no archive)*
+[https://blog.newrelic.com/2017/03/09/cloud-computing-leaders-to-follow-online/](https://blog.newrelic.com/2017/03/09/cloud-computing-leaders-to-follow-online/) *(offline)* · [archive](https://web.archive.org/web/20210926181613/https://newrelic.com/blog/nerd-life/cloud-computing-leaders-to-follow-online)
 
 La fondation Apache, ca marche comment    
 [https://www.apache.org/foundation/how-it-works.html](https://www.apache.org/foundation/how-it-works.html) · [archive](https://web.archive.org/web/20170314232100/https://www.apache.org/foundation/how-it-works.html)
