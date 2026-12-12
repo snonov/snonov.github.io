@@ -109,6 +109,6 @@ Various Java Oracle Licenses, to find your path
 
 Twitter  open sources recommandation algorithm     
 * [https://www.infoq.com/news/2023/04/twitter-algorithm/](https://www.infoq.com/news/2023/04/twitter-algorithm/) · [archive](https://web.archive.org/web/20230417041253/https://www.infoq.com/news/2023/04/twitter-algorithm/)    
-* [https://blog.twitter.com/en_us/topics/company/2023/a-new-era-of-transparency-for-twitter](https://blog.twitter.com/en_us/topics/company/2023/a-new-era-of-transparency-for-twitter)    
+* [https://blog.twitter.com/en_us/topics/company/2023/a-new-era-of-transparency-for-twitter](https://blog.twitter.com/en_us/topics/company/2023/a-new-era-of-transparency-for-twitter) · [archive](https://web.archive.org/web/20231209163207/https://blog.twitter.com/en_us/topics/company/2023/a-new-era-of-transparency-for-twitter)    
 * [https://github.com/twitter/the-algorithm](https://github.com/twitter/the-algorithm) · [archive](https://web.archive.org/web/20230417031213/https://github.com/twitter/the-algorithm)    
 

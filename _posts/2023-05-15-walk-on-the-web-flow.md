@@ -28,7 +28,7 @@ Prepare for what "Loom"s ahead by Dr. Heinz Kabutz, to go further in Loom compre
 * [https://www.youtube.com/watch?v=kb_cLmMAff4](https://www.youtube.com/watch?v=kb_cLmMAff4) · [archive](https://web.archive.org/web/20230515162539/https://www.youtube.com/watch?v=kb_cLmMAff4)     
 
 Java api performance impacts    
-* [https://blog.ycrash.io/2023/02/23/known-java-apis-unknown-performance-impact-confoo-2023/](https://blog.ycrash.io/2023/02/23/known-java-apis-unknown-performance-impact-confoo-2023/)     
+* [https://blog.ycrash.io/2023/02/23/known-java-apis-unknown-performance-impact-confoo-2023/](https://blog.ycrash.io/2023/02/23/known-java-apis-unknown-performance-impact-confoo-2023/) *(moved)* · [archive](https://web.archive.org/web/20230402034039/https://blog.ycrash.io/2023/02/23/known-java-apis-unknown-performance-impact-confoo-2023/)     
 
 Zoom on Java intern string pool    
 * [https://blog.ycrash.io/2022/08/03/java-string-intern-interesting-q-a/](https://blog.ycrash.io/2022/08/03/java-string-intern-interesting-q-a/) *(moved)* · [archive](https://web.archive.org/web/20230402024428/https://blog.ycrash.io/2022/08/03/java-string-intern-interesting-q-a/)    

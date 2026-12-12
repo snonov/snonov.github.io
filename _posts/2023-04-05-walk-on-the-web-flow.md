@@ -24,7 +24,7 @@ Your java profiler in 240 lines of code
 * [https://foojay.io/today/writing-a-profiler-in-240-lines-of-pure-java/](https://foojay.io/today/writing-a-profiler-in-240-lines-of-pure-java/) · [archive](https://web.archive.org/web/20230330082005/https://foojay.io/today/writing-a-profiler-in-240-lines-of-pure-java/)    
 
 Kirk Pepperdine about unified logging in java     
-* [https://www.kodewerk.com/java/gc/performance/2023/03/27/Unified_Logging.html](https://www.kodewerk.com/java/gc/performance/2023/03/27/Unified_Logging.html)    
+* [https://www.kodewerk.com/java/gc/performance/2023/03/27/Unified_Logging.html](https://www.kodewerk.com/java/gc/performance/2023/03/27/Unified_Logging.html) · [archive](https://web.archive.org/web/20230601074936/https://www.kodewerk.com/java/gc/performance/2023/03/27/Unified_Logging.html)    
 
 Java lock support     
 * [https://dzone.com/articles/java-concurrency-locksupport](https://dzone.com/articles/java-concurrency-locksupport) · [archive](https://web.archive.org/web/20230329213514/https://dzone.com/articles/java-concurrency-locksupport)    
@@ -36,7 +36,7 @@ Reactive programming, Spring reactor basics
 * [https://spring.io/blog/2023/03/28/context-propagation-with-project-reactor-1-the-basics](https://spring.io/blog/2023/03/28/context-propagation-with-project-reactor-1-the-basics) · [archive](https://web.archive.org/web/20230328114944/https://spring.io/blog/2023/03/28/context-propagation-with-project-reactor-1-the-basics)    
 
 Java native memory detailed    
-* [https://blog.picnic.nl/quest-to-the-os-java-native-memory-5d3ef68ffc0a](https://blog.picnic.nl/quest-to-the-os-java-native-memory-5d3ef68ffc0a)    
+* [https://blog.picnic.nl/quest-to-the-os-java-native-memory-5d3ef68ffc0a](https://blog.picnic.nl/quest-to-the-os-java-native-memory-5d3ef68ffc0a) *(offline)* · [archive](https://web.archive.org/web/20221127062400/https://blog.picnic.nl/quest-to-the-os-java-native-memory-5d3ef68ffc0a)    
 
 ## Tool   
 

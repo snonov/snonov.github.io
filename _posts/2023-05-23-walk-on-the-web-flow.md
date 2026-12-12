@@ -49,7 +49,7 @@ Card to resume TDD
 * [https://fr.agilitest.com/cards/tdd](https://fr.agilitest.com/cards/tdd) · [archive](https://web.archive.org/web/20230326192016/https://fr.agilitest.com/cards/tdd)    
 
 Gitops as an evolution of kubernetes     
-* [https://thenewstack.io/gitops-as-an-evolution-of-kubernetes/](https://thenewstack.io/gitops-as-an-evolution-of-kubernetes/)     
+* [https://thenewstack.io/gitops-as-an-evolution-of-kubernetes/](https://thenewstack.io/gitops-as-an-evolution-of-kubernetes/) · [archive](https://web.archive.org/web/20230522191321/https://thenewstack.io/gitops-as-an-evolution-of-kubernetes/)     
 
 Optimizing resource usage in Kubernetes (carlos sanchez)     
 * [https://www.youtube.com/watch?v=9hhu_AWiwok](https://www.youtube.com/watch?v=9hhu_AWiwok) · [archive](https://web.archive.org/web/20230517114447/https://www.youtube.com/watch?v=9hhu_AWiwok)     
@@ -60,7 +60,7 @@ Back to basis : BigO notation
 
 Java programmer's guide to Random numbers      
 * [https://blog.dandyer.co.uk/2008/04/03/a-java-programmers-guide-to-random-numbers-part-1-beyond-javautilrandom/](https://blog.dandyer.co.uk/2008/04/03/a-java-programmers-guide-to-random-numbers-part-1-beyond-javautilrandom/) · [archive](https://web.archive.org/web/20230428191438/https://blog.dandyer.co.uk/2008/04/03/a-java-programmers-guide-to-random-numbers-part-1-beyond-javautilrandom/)     
-* [https://blog.dandyer.co.uk/2008/04/06/a-java-programmers-guide-to-random-numbers-part-2-not-just-coins-and-dice/](https://blog.dandyer.co.uk/2008/04/06/a-java-programmers-guide-to-random-numbers-part-2-not-just-coins-and-dice/)     
+* [https://blog.dandyer.co.uk/2008/04/06/a-java-programmers-guide-to-random-numbers-part-2-not-just-coins-and-dice/](https://blog.dandyer.co.uk/2008/04/06/a-java-programmers-guide-to-random-numbers-part-2-not-just-coins-and-dice/) · [archive](https://web.archive.org/web/20230428224740/https://blog.dandyer.co.uk/2008/04/06/a-java-programmers-guide-to-random-numbers-part-2-not-just-coins-and-dice/)     
 
 ## Tool   
 

@@ -33,7 +33,7 @@ Gap between Java 11 to Java 17 : [https://openjdk.org/projects/jdk/17/jeps-since
 Java 17 Jep list : [https://openjdk.org/projects/jdk/17/](https://openjdk.org/projects/jdk/17/) · [archive](https://web.archive.org/web/20230320221355/https://openjdk.org/projects/jdk/17/)    
 Java 16 Jep list : [https://openjdk.org/projects/jdk/16/](https://openjdk.org/projects/jdk/16/) · [archive](https://web.archive.org/web/20230221144355/https://openjdk.org/projects/jdk/16/)    
 Java 15 Jep list : [https://openjdk.org/projects/jdk/16/](https://openjdk.org/projects/jdk/16/) · [archive](https://web.archive.org/web/20230221144355/https://openjdk.org/projects/jdk/16/)    
-Java 14 Jep list : [https://openjdk.org/projects/jdk/14/](https://openjdk.org/projects/jdk/14/)    
+Java 14 Jep list : [https://openjdk.org/projects/jdk/14/](https://openjdk.org/projects/jdk/14/) · [archive](https://web.archive.org/web/20230309085842/https://openjdk.org/projects/jdk/14/)    
 Java 13 Jep list : [https://openjdk.org/projects/jdk/13/](https://openjdk.org/projects/jdk/13/) · [archive](https://web.archive.org/web/20230203191820/https://openjdk.org/projects/jdk/13/)    
 Java 12 Jep list : [https://openjdk.org/projects/jdk/12/](https://openjdk.org/projects/jdk/12/) · [archive](https://web.archive.org/web/20221221171643/https://openjdk.org/projects/jdk/12/)    
 

@@ -48,7 +48,7 @@ Functionnal programming pattern (quite old, java 8)
 * [https://dzone.com/articles/functional-programming-patterns-with-java-8](https://dzone.com/articles/functional-programming-patterns-with-java-8) · [archive](https://web.archive.org/web/20220913030629/https://dzone.com/articles/functional-programming-patterns-with-java-8)    
 
 Simulate your Java bug to explore them    
-* [https://github.com/ycrash/buggyapp](https://github.com/ycrash/buggyapp)   
+* [https://github.com/ycrash/buggyapp](https://github.com/ycrash/buggyapp) · [archive](https://web.archive.org/web/20230512075203/https://github.com/ycrash/buggyapp)   
 * [https://blog.ycrash.io/2020/10/26/buggy-app-simulate-performance-problems/](https://blog.ycrash.io/2020/10/26/buggy-app-simulate-performance-problems/) *(moved)* · [archive](https://web.archive.org/web/20230402013823/https://blog.ycrash.io/2020/10/26/buggy-app-simulate-performance-problems/)    
 
 Introduction to Graph theory    
@@ -140,10 +140,10 @@ Database of databases (existing DB SQL, NoSQL and more)
 
 Langague and the way you think impact (Lera Boroditsky) :    
 * Intro : [https://www.youtube.com/watch?v=VHulvUwgFWo](https://www.youtube.com/watch?v=VHulvUwgFWo) · [archive](https://web.archive.org/web/20230320095459/https://www.youtube.com/watch?v=VHulvUwgFWo)    
-* [https://www.youtube.com/watch?v=I64RtGofPW8](https://www.youtube.com/watch?v=I64RtGofPW8)    
+* [https://www.youtube.com/watch?v=I64RtGofPW8](https://www.youtube.com/watch?v=I64RtGofPW8) · [archive](https://web.archive.org/web/20230428075807/https://www.youtube.com/watch?v=I64RtGofPW8)    
 
 Professionals computer science collection of conferences    
-* [https://conf.researchr.org/](https://conf.researchr.org/)    
+* [https://conf.researchr.org/](https://conf.researchr.org/) · [archive](https://web.archive.org/web/20230501054145/https://conf.researchr.org/)    
 
 For curious existing Github badges (unofficial)     
 * [https://github.com/drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) · [archive](https://web.archive.org/web/20220819234612/https://github.com/drknzz/GitHub-Achievements)    

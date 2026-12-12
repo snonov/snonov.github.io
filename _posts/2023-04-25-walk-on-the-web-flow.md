@@ -39,7 +39,7 @@ Some practical training with SOLID Java kata
 * [https://github.com/AaryaZemoso/SOLID-Principle-Katas](https://github.com/AaryaZemoso/SOLID-Principle-Katas) · [archive](https://web.archive.org/web/20261209220745/https://github.com/AaryaZemoso/SOLID-Principle-Katas)    
 
 Java and Generics    
-* [https://dzone.com/articles/generics-in-java-and-their-implementation](https://dzone.com/articles/generics-in-java-and-their-implementation)    
+* [https://dzone.com/articles/generics-in-java-and-their-implementation](https://dzone.com/articles/generics-in-java-and-their-implementation) · [archive](https://web.archive.org/web/20230424121407/https://dzone.com/articles/generics-in-java-and-their-implementation)    
 
 Review Java heap and stack concurrency    
 [https://jenkov.com/tutorials/java-concurrency/java-memory-model.html](https://jenkov.com/tutorials/java-concurrency/java-memory-model.html) · [archive](https://web.archive.org/web/20230330212445/https://jenkov.com/tutorials/java-concurrency/java-memory-model.html)    
@@ -61,7 +61,7 @@ A maven archetype for Springboot microservice
 
 A free and open resource with Machine Learning papers, code, datasets by    
 * [https://paperswithcode.com](https://paperswithcode.com) · [archive](https://web.archive.org/web/20230425220025/https://paperswithcode.com)     
-* [https://github.com/paperswithcode](https://github.com/paperswithcode)     
+* [https://github.com/paperswithcode](https://github.com/paperswithcode) · [archive](https://web.archive.org/web/20230324084239/https://github.com/paperswithcode)     
 
 Nice visual representaiotn of loadbalancing strategies    
 * [https://samwho.dev/load-balancing/](https://samwho.dev/load-balancing/) · [archive](https://web.archive.org/web/20230425185419/https://samwho.dev/load-balancing/)    
@@ -70,7 +70,7 @@ Video from Voxxed day Bucarest :
 * Ana-Maria Mihălceanu - A Glance At The Java Performance Toolbox : [https://www.youtube.com/watch?v=hHhmn2Sk2Z0](https://www.youtube.com/watch?v=hHhmn2Sk2Z0) · [archive](https://web.archive.org/web/20241204082439/https://www.youtube.com/watch?v=hHhmn2Sk2Z0)
 * Carlos Sanchez - We Moved one Java Product to Kubernetes and This Is What We Learned : [https://www.youtube.com/watch?v=agBH6Pb3tz0](https://www.youtube.com/watch?v=agBH6Pb3tz0) · [archive](https://web.archive.org/web/20230517114337/https://www.youtube.com/watch?v=agBH6Pb3tz0) 
 * Johan Janssen - Why and How to Upgrade to Java 17 (and Prepare for 21) : [https://www.youtube.com/watch?v=-W2OdeOdyYg](https://www.youtube.com/watch?v=-W2OdeOdyYg) · [archive](https://web.archive.org/web/20230522103156/https://www.youtube.com/watch?v=-W2OdeOdyYg)
-* Magda Miu - The 3As of Psychological Safety (increasingly present concept in the management of high-performing teams) : [https://www.youtube.com/watch?v=Rt2LubG24DA](https://www.youtube.com/watch?v=Rt2LubG24DA)    
+* Magda Miu - The 3As of Psychological Safety (increasingly present concept in the management of high-performing teams) : [https://www.youtube.com/watch?v=Rt2LubG24DA](https://www.youtube.com/watch?v=Rt2LubG24DA) · [archive](https://web.archive.org/web/20230429231720/https://www.youtube.com/watch?v=Rt2LubG24DA)    
 
 LLM (Large Language Model) introduction & ChatGPT     
 * [https://gist.github.com/rain-1/eebd5e5eb2784feecf450324e3341c8d](https://gist.github.com/rain-1/eebd5e5eb2784feecf450324e3341c8d) · [archive](https://web.archive.org/web/20230418033918/https://gist.github.com/rain-1/eebd5e5eb2784feecf450324e3341c8d)     
