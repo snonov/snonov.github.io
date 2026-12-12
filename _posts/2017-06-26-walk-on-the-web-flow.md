@@ -48,7 +48,7 @@ Internet traffic growth: Why platforms are critical for developers
 [https://www.oreilly.com/ideas/internet-traffic-growth-platforms-critical-for-developers](https://www.oreilly.com/ideas/internet-traffic-growth-platforms-critical-for-developers) *(moved)*
 
 Top 10 des raisons à l'insatisfaction des développeurs   
-[http://blog.takipi.com/what-are-the-top-10-causes-for-unhappiness-in-developers/](http://blog.takipi.com/what-are-the-top-10-causes-for-unhappiness-in-developers/) *(offline, no archive)*
+[http://blog.takipi.com/what-are-the-top-10-causes-for-unhappiness-in-developers/](http://blog.takipi.com/what-are-the-top-10-causes-for-unhappiness-in-developers/) *(offline)* · [archive](https://web.archive.org/web/20190720073100/http://blog.overops.com/what-are-the-top-10-causes-for-unhappiness-in-developers/)
 
 Digital currency en Chine   
 [https://www.technologyreview.com/s/608088/chinas-central-bank-has-begun-cautiously-testing-a-digital-currency/](https://www.technologyreview.com/s/608088/chinas-central-bank-has-begun-cautiously-testing-a-digital-currency/) · [archive](https://web.archive.org/web/20170705225603/https://www.technologyreview.com/s/608088/chinas-central-bank-has-begun-cautiously-testing-a-digital-currency/)
