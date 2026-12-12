@@ -32,7 +32,7 @@ Nouveau Garbage Collector ? Le ZGC
 ## Tool
 
 Grafana vs Kibana
-[http://blog.takipi.com/grafana-vs-kibana-how-to-get-the-most-out-of-your-data-visualization/](http://blog.takipi.com/grafana-vs-kibana-how-to-get-the-most-out-of-your-data-visualization/) *(offline, no archive)*
+[http://blog.takipi.com/grafana-vs-kibana-how-to-get-the-most-out-of-your-data-visualization/](http://blog.takipi.com/grafana-vs-kibana-how-to-get-the-most-out-of-your-data-visualization/) *(offline)* · [archive](https://web.archive.org/web/20190530135628/http://blog.overops.com/grafana-vs-kibana-how-to-get-the-most-out-of-your-data-visualization/)
 
 AWS cost explorer
 [https://aws.amazon.com/fr/blogs/aws/new-interactive-aws-cost-explorer-api/](https://aws.amazon.com/fr/blogs/aws/new-interactive-aws-cost-explorer-api/) · [archive](https://web.archive.org/web/20261205163648/https://aws.amazon.com/fr/blogs/aws/new-interactive-aws-cost-explorer-api/)
