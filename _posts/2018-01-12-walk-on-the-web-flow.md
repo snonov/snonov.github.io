@@ -8,7 +8,7 @@ tags : Restql Spolsky Stackwalker Java9 Java Graphql Rest Flink Webflowwalk Olap
 ## Architecture
 
 Sizer son cluster Flink
-[https://data-artisans.com/blog/how-to-size-your-apache-flink-cluster-general-guidelines](https://data-artisans.com/blog/how-to-size-your-apache-flink-cluster-general-guidelines)
+[https://data-artisans.com/blog/how-to-size-your-apache-flink-cluster-general-guidelines](https://data-artisans.com/blog/how-to-size-your-apache-flink-cluster-general-guidelines) · [archive](https://web.archive.org/web/20190718043329/https://www.ververica.com/blog/how-to-size-your-apache-flink-cluster-general-guidelines)
 
 OLAP side : Kylin, Druids
 [https://fr.slideshare.net/argonauts007/kylin-and-druid-presentation](https://fr.slideshare.net/argonauts007/kylin-and-druid-presentation) *(moved)* · [archive](https://web.archive.org/web/20191112091314/https://www.slideshare.net/argonauts007/kylin-and-druid-presentation)
