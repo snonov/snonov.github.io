@@ -13,7 +13,7 @@ How LinkedIn review PR with Ai
 ## Dev
 
 State of AI-Assisted Software Engineering  
-	• [https://gun.io/blog/strategy/state-of-ai-assisted-software-engineering/](https://gun.io/blog/strategy/state-of-ai-assisted-software-engineering/)
+	• [https://gun.io/blog/strategy/state-of-ai-assisted-software-engineering/](https://gun.io/blog/strategy/state-of-ai-assisted-software-engineering/) · [archive](https://web.archive.org/web/20261212071752/https://gun.io/blog/strategy/state-of-ai-assisted-software-engineering/)
 
 Is ai next layer of abstraction  
 	• [https://blog.ploeh.dk/2026/11/02/is-ai-the-next-layer-of-abstraction/](https://blog.ploeh.dk/2026/11/02/is-ai-the-next-layer-of-abstraction/) · [archive](https://web.archive.org/web/20261112065837/https://blog.ploeh.dk/2026/11/02/is-ai-the-next-layer-of-abstraction/)
