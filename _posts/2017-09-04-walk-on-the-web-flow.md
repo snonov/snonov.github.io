@@ -32,7 +32,7 @@ Les principaux paradigmes
 [https://www.info.ucl.ac.be/](https://www.info.ucl.ac.be/) *(moved)* · [archive](https://web.archive.org/web/20081201101414/https://www.info.ucl.ac.be/)~pvr/paradigmsDIAGRAMeng108.pdf
 
 Flink's SQL, KSQL  
-[https://data-artisans.com/blog/flink-streaming-sql-ksql-stream-processing](https://data-artisans.com/blog/flink-streaming-sql-ksql-stream-processing)
+[https://data-artisans.com/blog/flink-streaming-sql-ksql-stream-processing](https://data-artisans.com/blog/flink-streaming-sql-ksql-stream-processing) · [archive](https://web.archive.org/web/20191206225115/https://www.ververica.com/blog/flink-streaming-sql-ksql-stream-processing)
 
 Les différents types de mock  
 [http://blog.tremblay.pro/2017/09/mocks.html](http://blog.tremblay.pro/2017/09/mocks.html) · [archive](https://web.archive.org/web/20170908145303/http://blog.tremblay.pro/2017/09/mocks.html)
