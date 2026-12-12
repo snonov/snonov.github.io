@@ -37,7 +37,7 @@ Really nice series on Java 8, lambda, streams, ....
 * [https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-12-insight-into-s](https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-12-insight-into-s) · [archive](https://web.archive.org/web/20180414003234/https://dzone.com/articles/jλvλ-8-a-comprehensive-look-part-12-insight-into-s)
 
 How JVM is working    
-* [https://blog.takipi.com/jvm-architecture-101-get-to-know-your-virtual-machine/](https://blog.takipi.com/jvm-architecture-101-get-to-know-your-virtual-machine/)
+* [https://blog.takipi.com/jvm-architecture-101-get-to-know-your-virtual-machine/](https://blog.takipi.com/jvm-architecture-101-get-to-know-your-virtual-machine/) · [archive](https://web.archive.org/web/20190330235029/https://blog.overops.com/jvm-architecture-101-get-to-know-your-virtual-machine/)
 * [https://www.javacodegeeks.com/2018/04/jvm-architecture-jvm-class-loader-and-runtime-data-areas.html](https://www.javacodegeeks.com/2018/04/jvm-architecture-jvm-class-loader-and-runtime-data-areas.html) · [archive](https://web.archive.org/web/20190123163858/https://www.javacodegeeks.com/2018/04/jvm-architecture-jvm-class-loader-and-runtime-data-areas.html)
 * [https://www.javacodegeeks.com/2018/04/jvm-architecture-execution-engine-in-jvm.html](https://www.javacodegeeks.com/2018/04/jvm-architecture-execution-engine-in-jvm.html) · [archive](https://web.archive.org/web/20191215061433/https://www.javacodegeeks.com/2018/04/jvm-architecture-execution-engine-in-jvm.html)
 
