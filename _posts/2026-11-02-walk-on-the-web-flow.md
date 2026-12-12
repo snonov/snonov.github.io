@@ -8,7 +8,7 @@ tags : Technicaldebt Legacy Agent Code Programming Extremeprogramming Elricrambl
 ## Architecture
 
 Technical debt  
-	• [https://gun.io/blog/resources/technical-debt/](https://gun.io/blog/resources/technical-debt/)
+	• [https://gun.io/blog/resources/technical-debt/](https://gun.io/blog/resources/technical-debt/) · [archive](https://web.archive.org/web/20261212071717/https://gun.io/blog/resources/technical-debt/)
 
 ## Dev
 
@@ -30,7 +30,7 @@ Linus Torvalds about ai (mail)
 	• [https://mid.mail-archive.com/linux-kernel%40vger.kernel.org/msg2663526.html](https://mid.mail-archive.com/linux-kernel%40vger.kernel.org/msg2663526.html) · [archive](https://web.archive.org/web/20261102060903/https://mid.mail-archive.com/linux-kernel%40vger.kernel.org/msg2663526.html)
 
 Companies difficulties with ai  
-	• [https://medium.com/@tpierrain/pourquoi-certaines-entreprises-ne-sy-retrouvent-pas-encore-avec-l-ia-b8d85f9550f4](https://medium.com/@tpierrain/pourquoi-certaines-entreprises-ne-sy-retrouvent-pas-encore-avec-l-ia-b8d85f9550f4)
+	• [https://medium.com/@tpierrain/pourquoi-certaines-entreprises-ne-sy-retrouvent-pas-encore-avec-l-ia-b8d85f9550f4](https://medium.com/@tpierrain/pourquoi-certaines-entreprises-ne-sy-retrouvent-pas-encore-avec-l-ia-b8d85f9550f4) · [archive](https://web.archive.org/web/20261212071944/https://medium.com/@tpierrain/pourquoi-certaines-entreprises-ne-sy-retrouvent-pas-encore-avec-l-ia-b8d85f9550f4)
 
 Redesigning source control at Anthropic  
 	• [https://www.anthropic.com/research/redesigning-source-control](https://www.anthropic.com/research/redesigning-source-control) · [archive](https://web.archive.org/web/20261025025219/https://www.anthropic.com/research/redesigning-source-control)
