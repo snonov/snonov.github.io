@@ -42,7 +42,7 @@ Java package FlameGraph
 [http://www.brendangregg.com/blog/2017-06-30/package-flame-graph.html](http://www.brendangregg.com/blog/2017-06-30/package-flame-graph.html) · [archive](https://web.archive.org/web/20170711192005/http://www.brendangregg.com/blog/2017-06-30/package-flame-graph.html)
 
 Monitoring Docker / Java  
-[http://blog.takipi.com/docker-monitoring-5-methods-for-monitoring-java-applications-in-docker/](http://blog.takipi.com/docker-monitoring-5-methods-for-monitoring-java-applications-in-docker/) *(offline, no archive)*
+[http://blog.takipi.com/docker-monitoring-5-methods-for-monitoring-java-applications-in-docker/](http://blog.takipi.com/docker-monitoring-5-methods-for-monitoring-java-applications-in-docker/) *(offline)* · [archive](https://web.archive.org/web/20190818040330/http://blog.overops.com/docker-monitoring-5-methods-for-monitoring-java-applications-in-docker/)
 
 Tensorflow  
 [https://www.infoq.com/presentations/tensorflow-concepts](https://www.infoq.com/presentations/tensorflow-concepts) · [archive](https://web.archive.org/web/20171104023805/https://www.infoq.com/presentations/tensorflow-concepts)
