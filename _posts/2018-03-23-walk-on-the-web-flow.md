@@ -40,7 +40,7 @@ Java 10 is out
 * [https://twitter.com/trisha_gee/status/976165745360015361](https://twitter.com/trisha_gee/status/976165745360015361)
 
 The future of the java platform   
-[https://blog.takipi.com/new-ebook-the-ultimate-guide-to-the-future-of-the-java-platform/](https://blog.takipi.com/new-ebook-the-ultimate-guide-to-the-future-of-the-java-platform/)
+[https://blog.takipi.com/new-ebook-the-ultimate-guide-to-the-future-of-the-java-platform/](https://blog.takipi.com/new-ebook-the-ultimate-guide-to-the-future-of-the-java-platform/) · [archive](https://web.archive.org/web/20190404203316/https://blog.overops.com/new-ebook-the-ultimate-guide-to-the-future-of-the-java-platform/)
 
 Java custom runtime    
 [https://www.azul.com/the-incredible-shrinking-java-platform/](https://www.azul.com/the-incredible-shrinking-java-platform/) *(moved)* · [archive](https://web.archive.org/web/20180322020903/https://www.azul.com/the-incredible-shrinking-java-platform/)
