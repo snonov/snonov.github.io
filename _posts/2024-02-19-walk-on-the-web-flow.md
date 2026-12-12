@@ -129,7 +129,7 @@ Tool data media analysis
 * [https://medialab.sciencespo.fr/outils/](https://medialab.sciencespo.fr/outils/)    
 
 Tool, lib JavaParser    
-* [https://javaparser.org/](https://javaparser.org/)
+* [https://javaparser.org/](https://javaparser.org/) · [archive](https://web.archive.org/web/20221102110027/https://javaparser.org/)
 * [https://github.com/javaparser/javaparser](https://github.com/javaparser/javaparser)
 
 AI tool on scholar paper    

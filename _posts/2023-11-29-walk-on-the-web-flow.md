@@ -32,7 +32,7 @@ Cinnamon, a new resiliency approach at Uber
 * [https://medium.com/@bmarquie/bits-of-thought-cinnamon-a-new-resiliency-approach-at-uber-996c078b5b7b](https://medium.com/@bmarquie/bits-of-thought-cinnamon-a-new-resiliency-approach-at-uber-996c078b5b7b)      
 
 Pattern of distributed system    
-* [https://martinfowler.com/articles/patterns-of-distributed-systems/](https://martinfowler.com/articles/patterns-of-distributed-systems/)     
+* [https://martinfowler.com/articles/patterns-of-distributed-systems/](https://martinfowler.com/articles/patterns-of-distributed-systems/) · [archive](https://web.archive.org/web/20200924004526/https://martinfowler.com/articles/patterns-of-distributed-systems/)     
 
 Brief History of Jackson the JSON processor      
 * [http://www.cowtowncoder.com/blog/archives/2013/08/entry_479.html](http://www.cowtowncoder.com/blog/archives/2013/08/entry_479.html)    
@@ -40,7 +40,7 @@ Brief History of Jackson the JSON processor
 
 Mass refactoring with AI (Aws Qcode CodeWhisperer and Openrewrite)   
 * [https://aws.amazon.com/fr/blogs/aws/upgrade-your-java-applications-with-amazon-q-code-transformation-preview/](https://aws.amazon.com/fr/blogs/aws/upgrade-your-java-applications-with-amazon-q-code-transformation-preview/)     
-* [https://docs.openrewrite.org/](https://docs.openrewrite.org/)     
+* [https://docs.openrewrite.org/](https://docs.openrewrite.org/) · [archive](https://web.archive.org/web/20230822174223/https://docs.openrewrite.org/)     
 * [https://www.moderne.io/](https://www.moderne.io/)     
 
 ## Dev   
@@ -96,7 +96,7 @@ Latency problem
 
 Some shells tools 
 Nu Shell    
-* [https://www.nushell.sh/](https://www.nushell.sh/)    
+* [https://www.nushell.sh/](https://www.nushell.sh/) · [archive](https://web.archive.org/web/20230703124823/https://www.nushell.sh/)    
 * [https://github.com/nushell/nushell](https://github.com/nushell/nushell)    
 Sshx (A secure web-based, collaborative terminal)    
 * [https://sshx.io/](https://sshx.io/)     
