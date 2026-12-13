@@ -26,7 +26,7 @@ Why resist generative ai
 
 Tdd with ai agent  
 	• [https://coding-is-like-cooking.info/2026/11/how-to-use-test-driven-development-with-ai-agents-without-lowering-code-quality/](https://coding-is-like-cooking.info/2026/11/how-to-use-test-driven-development-with-ai-agents-without-lowering-code-quality/) · [archive](https://web.archive.org/web/20261112065940/https://coding-is-like-cooking.info/2026/11/how-to-use-test-driven-development-with-ai-agents-without-lowering-code-quality/)  
-	• [http://youtu.be/a6HYpocKwXU](http://youtu.be/a6HYpocKwXU) · [archive](https://web.archive.org/web/20261112070050/http://youtu.be/a6HYpocKwXU)
+	• [http://youtu.be/a6HYpocKwXU](http://youtu.be/a6HYpocKwXU) *(moved)* · [archive](https://web.archive.org/web/20261112070050/http://youtu.be/a6HYpocKwXU)
 
 ## Tool
 
