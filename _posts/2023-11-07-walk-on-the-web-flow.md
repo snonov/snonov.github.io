@@ -73,30 +73,30 @@ Java tool Jeyzer (incident analysis solution)
 Langchain4j
 * Home project [https://github.com/langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) · [archive](https://web.archive.org/web/20231009223621/https://github.com/langchain4j/langchain4j)    
 * [https://www.baeldung.com/java-langchain-basics](https://www.baeldung.com/java-langchain-basics) · [archive](https://web.archive.org/web/20231129092712/https://www.baeldung.com/java-langchain-basics)    
-* Liz Raes talk at Devoxx [https://youtu.be/BD1MSLbs9KE?si=Hhc0vamMwCkEsXlc](https://youtu.be/BD1MSLbs9KE?si=Hhc0vamMwCkEsXlc)     
-* Guillaume Laforge article [https://glaforge.dev/posts/2023/09/25/discovering-langchain4j/](https://glaforge.dev/posts/2023/09/25/discovering-langchain4j/)    
+* Liz Raes talk at Devoxx [https://youtu.be/BD1MSLbs9KE?si=Hhc0vamMwCkEsXlc](https://youtu.be/BD1MSLbs9KE?si=Hhc0vamMwCkEsXlc) · [archive](https://web.archive.org/web/20261213083234/https://youtu.be/BD1MSLbs9KE?si=Hhc0vamMwCkEsXlc)     
+* Guillaume Laforge article [https://glaforge.dev/posts/2023/09/25/discovering-langchain4j/](https://glaforge.dev/posts/2023/09/25/discovering-langchain4j/) · [archive](https://web.archive.org/web/20230927115147/https://glaforge.dev/posts/2023/09/25/discovering-langchain4j/)    
 
 Piece of history (from JRockit) of JMC     
-* [https://fr.slideshare.net/DavidBuck7/jdk-mission-control-where-we-are-where-we-are-going-code-one-2019](https://fr.slideshare.net/DavidBuck7/jdk-mission-control-where-we-are-where-we-are-going-code-one-2019)     
+* [https://fr.slideshare.net/DavidBuck7/jdk-mission-control-where-we-are-where-we-are-going-code-one-2019](https://fr.slideshare.net/DavidBuck7/jdk-mission-control-where-we-are-where-we-are-going-code-one-2019) · [archive](https://web.archive.org/web/20210420180605/https://www.slideshare.net/DavidBuck7/jdk-mission-control-where-we-are-where-we-are-going-code-one-2019)     
 
 Use Jacoco to find dead code     
-* [https://foojay.io/today/how-to-find-dead-code-in-your-java-services/](https://foojay.io/today/how-to-find-dead-code-in-your-java-services/)     
+* [https://foojay.io/today/how-to-find-dead-code-in-your-java-services/](https://foojay.io/today/how-to-find-dead-code-in-your-java-services/) · [archive](https://web.archive.org/web/20231201140013/https://foojay.io/today/how-to-find-dead-code-in-your-java-services/)     
 
 Some Java Lib for AI, machine learning Development :    
-* Deeplearning4j : [https://github.com/deeplearning4j/deeplearning4j](https://github.com/deeplearning4j/deeplearning4j)    
-* Weka [https://www.cs.waikato.ac.nz/ml/weka/](https://www.cs.waikato.ac.nz/ml/weka/)    
-* Encog : [https://www.heatonresearch.com/encog/](https://www.heatonresearch.com/encog/)    
+* Deeplearning4j : [https://github.com/deeplearning4j/deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) · [archive](https://web.archive.org/web/20230929045756/https://github.com/deeplearning4j/deeplearning4j)    
+* Weka [https://www.cs.waikato.ac.nz/ml/weka/](https://www.cs.waikato.ac.nz/ml/weka/) · [archive](https://web.archive.org/web/20231023175111/https://www.cs.waikato.ac.nz/ml/weka/)    
+* Encog : [https://www.heatonresearch.com/encog/](https://www.heatonresearch.com/encog/) · [archive](https://web.archive.org/web/20231023083809/https://www.heatonresearch.com/encog/)    
 
 ## Various
 
 LLM and generative AI blog post    
-* [https://www.confluent.io/blog/get-started-with-generative-ai/](https://www.confluent.io/blog/get-started-with-generative-ai/)    
+* [https://www.confluent.io/blog/get-started-with-generative-ai/](https://www.confluent.io/blog/get-started-with-generative-ai/) · [archive](https://web.archive.org/web/20231205091641/https://www.confluent.io/blog/get-started-with-generative-ai/)    
 
 Oreilly about knowledge     
-* [https://www.forbes.com/sites/brucerogers/2023/09/21/how-oreilly-media-helped-change-the-world-by-sharing-knowledge/?sh=4a05c95274f9](https://www.forbes.com/sites/brucerogers/2023/09/21/how-oreilly-media-helped-change-the-world-by-sharing-knowledge/?sh=4a05c95274f9)    
+* [https://www.forbes.com/sites/brucerogers/2023/09/21/how-oreilly-media-helped-change-the-world-by-sharing-knowledge/?sh=4a05c95274f9](https://www.forbes.com/sites/brucerogers/2023/09/21/how-oreilly-media-helped-change-the-world-by-sharing-knowledge/?sh=4a05c95274f9) · [archive](https://web.archive.org/web/20261213083333/https://www.forbes.com/sites/brucerogers/2023/09/21/how-oreilly-media-helped-change-the-world-by-sharing-knowledge/?sh=4a05c95274f9)    
 
 Tips for your Github profile    
-* [https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/](https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/)     
+* [https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/](https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/) *(moved)* · [archive](https://web.archive.org/web/20231105212900/https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/)     
 
 OpenAI interview     
-* [https://www.wired.com/story/what-openai-really-wants/](https://www.wired.com/story/what-openai-really-wants/)     
+* [https://www.wired.com/story/what-openai-really-wants/](https://www.wired.com/story/what-openai-really-wants/) · [archive](https://web.archive.org/web/20231107200717/https://www.wired.com/story/what-openai-really-wants/)     

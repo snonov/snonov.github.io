@@ -9,21 +9,21 @@ Nice coverage of the subject in "The Well-Grounded Java Developer, Second Editio
 
 Enhanced type inference in java is done with var keyword that is not a reserved keyword (you can name a variable var). This feature of the source code compiler enables the compiler to work out some of the type information in programs automatically. As a result, it doesn’t need to be told everything explicitly.   
 But here are some steps before :
-* Java 5, when generic methods were introduced with [JSR 14](https://jcp.org/en/jsr/detail?id=14) inspired by [GJ](https://homepages.inf.ed.ac.uk/wadler/gj/)
-* Java 7, significant enhancement to type inference in Java came with diamond syntax, part of [JSR 334](https://jcp.org/en/jsr/detail?id=334) with Improved Type Inference for Generic Instance Creation (diamond). Those enhancement were called also named Coin project.
-* Java 8, more type inference to support usage with lambda expressions with [JEP 101](https://openjdk.org/jeps/101), example
+* Java 5, when generic methods were introduced with [JSR 14](https://jcp.org/en/jsr/detail?id=14) · [archive](https://web.archive.org/web/20240301140605/https://jcp.org/en/jsr/detail?id=14) inspired by [GJ](https://homepages.inf.ed.ac.uk/wadler/gj/) · [archive](https://web.archive.org/web/20230202220346/https://homepages.inf.ed.ac.uk/wadler/gj/)
+* Java 7, significant enhancement to type inference in Java came with diamond syntax, part of [JSR 334](https://jcp.org/en/jsr/detail?id=334) · [archive](https://web.archive.org/web/20240221183200/https://jcp.org/en/jsr/detail?id=334) with Improved Type Inference for Generic Instance Creation (diamond). Those enhancement were called also named Coin project.
+* Java 8, more type inference to support usage with lambda expressions with [JEP 101](https://openjdk.org/jeps/101) · [archive](https://web.archive.org/web/20240318023147/https://openjdk.org/jeps/101), example
 ```
 Function<String, Integer> lengthFn = s -> s.length();
 ```
-* Java 10, major change with arrival of Local Variable Type Inference (LVTI), otherwise known as var. This come with [JEP 286](https://openjdk.org/jeps/286)
-* Java 11, linked to previous JEP 286, [JEP 323](https://openjdk.org/jeps/323) LVTI for lambda parameters delivered     
+* Java 10, major change with arrival of Local Variable Type Inference (LVTI), otherwise known as var. This come with [JEP 286](https://openjdk.org/jeps/286) · [archive](https://web.archive.org/web/20240324202825/https://openjdk.org/jeps/286)
+* Java 11, linked to previous JEP 286, [JEP 323](https://openjdk.org/jeps/323) · [archive](https://web.archive.org/web/20240206135002/https://openjdk.org/jeps/323) LVTI for lambda parameters delivered     
 
 Take care : 
 * does not introduce dynamic typing, and all Java variables continue to have static types at all times
 * compiler applies a form of constraint solving
 * var is implemented solely in the source code compiler (javac) and has no runtime or performance effect whatsoever
 
-LVTI style guide with best practises : [https://openjdk.org/projects/amber/guides/lvti-style-guide](https://openjdk.org/projects/amber/guides/lvti-style-guide)
+LVTI style guide with best practises : [https://openjdk.org/projects/amber/guides/lvti-style-guide](https://openjdk.org/projects/amber/guides/lvti-style-guide) · [archive](https://web.archive.org/web/20240228180815/https://openjdk.org/projects/amber/guides/lvti-style-guide)
 
 Giving **Principles** :
 * Reading code is more important than writing code
