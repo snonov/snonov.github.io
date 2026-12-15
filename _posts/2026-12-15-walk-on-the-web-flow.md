@@ -2,7 +2,7 @@
 layout: post
 title: "Walk on the web flow 20261215"
 date: 2026-12-15
-tags : Ai Software Factory Graph Cypher Llm Rodjohnson Database Netflix Inference Designsystem Pattern Blend Language Proof Block Bigo Algorithm Measure Java Latency Throughput Percentil Performance Gitlab Prompt Injection Craft Agent Emilybache Bd Kata Outsidein Tdd Buzz Workspace Human Floorplan Codebase Visualize Map Architecture Design Tool Podcast Interview Claude Code Mode Flag Shirudo Cyber Ebpf Openai Md Book Math Machinelearning Webflowwalk
+tags : Ai Software Factory Graph Cypher Llm Rodjohnson Database Netflix Inference Designsystem Pattern Blend Language Proof Block Bigo Algorithm Measure Java Latency Throughput Percentile Performance Gitlab Prompt Injection Craft Agent Emilybache Bd Kata Outsidein Tdd Buzz Workspace Human Floorplan Codebase Visualize Map Architecture Design Tool Podcast Interview Claude Code Mode Flag Shirudo Cyber Ebpf Openai Md Book Math Machinelearning Webflowwalk
 ---
 
 ## Architecture
