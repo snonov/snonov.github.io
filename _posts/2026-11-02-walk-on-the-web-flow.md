@@ -2,7 +2,7 @@
 layout: post
 title: "Walk on the web flow 20261102"
 date: 2026-11-02
-tags : Technicaldebt Legacy Agent Code Programming Extremeprogramming Elricrambles Git Maven Build Reproducible Anthropic Sanbox Linustorvalds Ai Linux Opinion Companies Difficulties Thomaspierrain Sourcecontrol Second Time Rework Refatoring Talker Java Javaspecialist Ubiquitous Employment Webflowwalk
+tags : Technicaldebt Legacy Agent Code Programming Extremeprogramming Elricrambles Git Maven Build Reproducible Anthropic Sandbox Linustorvalds Ai Linux Opinion Companies Difficulties Thomaspierrain Sourcecontrol Second Time Rework Refactoring Talker Java Javaspecialist Ubiquitous Employment Webflowwalk
 ---
 
 ## Architecture

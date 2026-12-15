@@ -2,7 +2,7 @@
 layout: post
 title: "Walk on the web flow 20170220"
 date: 2017-01-24
-tags : Monad Functionnal Threaddump Io Zipkin Beam Java9 Java Webflowwalk
+tags : Monad Functional Threaddump Io Zipkin Beam Java9 Java Webflowwalk
 ---
 
 ## Java

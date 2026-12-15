@@ -2,7 +2,7 @@
 layout: post
 title: "Walk on the web flow 20170829"
 date: 2017-08-29
-tags : Machinelearning Kaldi Java Docker Kql Kafka Branchprediction Functionnal Vavr Microservices Webflowwalk
+tags : Machinelearning Kaldi Java Docker Kql Kafka Branchprediction Functional Vavr Microservices Webflowwalk
 ---
 
 ## Architecture

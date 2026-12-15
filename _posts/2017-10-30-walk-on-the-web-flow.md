@@ -2,7 +2,7 @@
 layout: post
 title: "Walk on the web flow 20171030"
 date: 2017-10-30
-tags : Rockscript Neo4j Lambda Hpts Dynamicprogramming Greggbrendan Complexe Reactive Microservices Serverless Scs Architecture Webflowwalk
+tags : Rockscript Neo4j Lambda Hpts Dynamicprogramming Greggbrendan Complex Reactive Microservices Serverless Scs Architecture Webflowwalk
 ---
 
 ## Architecture

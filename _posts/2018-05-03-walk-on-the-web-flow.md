@@ -2,7 +2,7 @@
 layout: post
 title: "Walk on the web flow 20180503"
 date: 2018-05-03
-tags : Jakartaee Pluralsight Gimbal Kubernetes Spring Java10 Reactiveprogramming Webflux Keytool Java9 Lambda Functionnal State Highthroughput Javaheap Espresso Cloud Webflowwalk
+tags : Jakartaee Pluralsight Gimbal Kubernetes Spring Java10 Reactiveprogramming Webflux Keytool Java9 Lambda Functional State Highthroughput Javaheap Espresso Cloud Webflowwalk
 ---
 
 ## Architecture

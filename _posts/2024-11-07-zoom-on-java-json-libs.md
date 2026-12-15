@@ -2,7 +2,7 @@
 layout: post
 title: "Zoom on java Json Libraries"
 date: 2024-11-07
-tags : Java Ecosystem Librairies Json Zoomon Jackson Openapi Swagger Pojo Contract Generate
+tags : Java Ecosystem Libraries Json Zoomon Jackson Openapi Swagger Pojo Contract Generate
 ---
 
 Quick drop it on some Java references libraries to work with Json.      

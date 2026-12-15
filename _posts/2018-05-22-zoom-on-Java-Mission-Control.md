@@ -2,7 +2,7 @@
 layout: post
 title: "Zoom on Java Mission Control"
 date: 2018-05-22
-tags : Zoomon Javamissioncontrol Jmc Flighrecord Profiling Jvm
+tags : Zoomon Javamissioncontrol Jmc Flightrecord Profiling Jvm
 ---
 
 ## Root links   
